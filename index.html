@@ -15,15 +15,18 @@
   "jobTitle": "Clinical Psychologist (임상심리전문가)",
   "affiliation": {"@type": "Organization", "name": "University of Wisconsin-Madison"},
   "url": "https://minkyung-yim.github.io/",
+  "sameAs": [
+    "https://scholar.google.com/citations?user=jqFZfL0AAAAJ",
+    "https://orcid.org/0000-0002-6833-9583"
+  ]
 }
 </script>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nanum+Myeongjo:wght@400;700;800&display=swap">
-  
 <style>
   :root { --bg:#E5E3E4; --card:#f5f4f4; --text:#1E1702; --muted:#342005; --line:#8C886B; --accent:#047C58; }
   html { scroll-behavior:smooth; }
   body { background:var(--bg); color:var(--text); line-height:1.7;
-         font-family:"Nanum Myeonjo",serif; word-break:keep-all;}
+         font-family:"Nanum Myeongjo",serif; word-break:keep-all; }
   main { max-width:760px; margin:0 auto; padding:56px 24px 80px; }
   nav { display:flex; gap:20px; flex-wrap:wrap; font-size:14px; margin-bottom:48px; }
   nav a { color:var(--muted); text-decoration:none; }
@@ -31,23 +34,24 @@
   header { display:flex; gap:28px; align-items:center; flex-wrap:wrap; }
   header img { width:140px; height:140px; border-radius:50%; object-fit:cover; }
   h1 { font-size:34px; line-height:1.3; }
-  h1 span { font-size:22px; color:var(--muted); font-weight:400; }
+  h1 span { font-size:22px; font-weight:400; }
+  h1, h1 span { color:var(--accent); }
   .role { color:var(--accent); font-weight:600; margin:6px 0; }
   .aff { color:var(--muted); font-size:15px; }
   section { margin-top:56px; }
-  h2 { font-size:21px; padding-bottom:8px; margin-bottom:20px; border-bottom:2px solid #047C58; }
-  .card h3 { font-size:16px; line-height:1.5; }
+  h2 { font-size:21px; padding-bottom:8px; margin-bottom:20px; border-bottom:2px solid var(--accent); }
+  h3 { font-size:16px; line-height:1.5; }
   .meta { font-size:14px; color:var(--muted); }
   a { color:inherit; }
   ul { padding-left:20px; }
+  li { margin-bottom:6px; }
   footer { margin-top:64px; font-size:13px; color:var(--muted); }
-   h1, h1 span { color:var(--accent); }
   section a:visited { color:#8C886B; }
   section a:hover { color:var(--accent); }
   .box { background:rgba(255,255,255,0.5); padding:20px 24px; margin-top:-20px; }
   .box > :first-child { margin-top:0; }
   .box > :last-child { margin-bottom:0; }
-  .box .card { background:none; border:0; box-shadow:none; margin:0; padding:16px 0; border-bottom:1px solid rgba(140,136,107,0.35); }
+  .box .card { padding:16px 0; border-bottom:1px solid rgba(140,136,107,0.35); }
   .box .card:last-child { border-bottom:0; padding-bottom:0; }
   .box h3 { margin-top:0; }
 </style>
@@ -60,6 +64,10 @@
     <a href="#publications">Publications</a>
     <a href="#books">Books</a>
     <a href="#education">Education</a>
+    <a href="#clinical">Clinical</a>
+    <a href="#teaching">Teaching</a>
+    <a href="#talks">Talks</a>
+    <a href="#awards">Awards</a>
   </nav>
 
   <header>
@@ -69,96 +77,162 @@
       <p class="role">Clinical Psychologist · 임상심리전문가</p>
       <p class="aff">Postdoctoral Fellow, ASSIST Lab, Department of Psychology<br>
       University of Wisconsin–Madison<br>Fulbright Postdoctoral Fellow</p>
-      <p><a href="https://scholar.google.com/citations?user=jqFZfL0AAAAJ" target="_blank">Google Scholar</a> · <a href="https://orcid.org/0000-0002-6833-9583">ORCID</a></p>
+      <p><a href="mailto:myim4@wisc.edu">myim4@wisc.edu</a> ·
+         <a href="https://scholar.google.com/citations?user=jqFZfL0AAAAJ" target="_blank" rel="noopener">Google Scholar</a> ·
+         <a href="https://orcid.org/0000-0002-6833-9583" target="_blank" rel="noopener">ORCID</a></p>
     </div>
   </header>
 
   <section id="about">
     <h2>About</h2>
     <div class="box">
-    <p>I am a clinical psychologist and researcher studying nonsuicidal self-injury and suicide.</p>
-    <p>자해와 자살을 연구하는 임상심리전문가 임민경입니다.</p>
+      <p>I am a clinical psychologist and researcher studying nonsuicidal self-injury and suicide.</p>
+      <p>자해와 자살을 연구하는 임상심리전문가 임민경입니다.</p>
     </div>
   </section>
 
   <section id="research">
     <h2>Research Interests</h2>
-    <ul>
-      <li>Nonsuicidal self-injury (NSSI) and suicide</li>
-      <li>Psychometrics and scale validation</li>
-      <li>Machine learning with longitudinal clinical data</li>
-      <li>Digital and CBT-based interventions</li>
-    </ul>
+    <div class="box">
+      <ul>
+        <li>Nonsuicidal self-injury (NSSI) and suicide</li>
+        <li>Psychometrics and scale validation</li>
+        <li>Machine learning with longitudinal clinical data</li>
+        <li>Digital and CBT-based interventions</li>
+      </ul>
+    </div>
   </section>
 
   <section id="publications">
-   <section id="publications">
     <h2>Publications</h2>
-    <p class="meta" style="margin-bottom:14px">† Co-first authors</p>
+    <div class="box">
+      <p class="meta">† Co-first authors</p>
 
-    <div class="card">
-      <h3><a href="https://doi.org/10.2196/76028">Efficacy of a cognitive behavioral therapy–based online self-help group for depression and suicide ideation: Randomized controlled trial</a></h3>
-      <p class="meta"><b>Yim, M.†</b>, Kim, H.†, Lee, S. E., Jo, E., &amp; Hur, J. W. (2026). <i>JMIR mHealth and uHealth, 14</i>(1), e76028.</p>
-    </div>
-    <div class="card">
-      <h3><a href="https://doi.org/10.1080/07481756.2026.2636808">The psychometric properties of the Korean version of the Reasons for Living Inventory for Young Adults–II</a></h3>
-      <p class="meta"><b>Yim, M.</b>, Kim, G., Bae, H., &amp; Hur, J. W. (2026). <i>Measurement and Evaluation in Counseling and Development, 59</i>(4), 461–478.</p>
-    </div>
-    <div class="card">
-      <h3><a href="https://doi.org/10.1186/s40359-026-04075-7">From childhood maltreatment to depression and anxiety: A network approach focusing on perceived emotional invalidation</a></h3>
-      <p class="meta">Bae, H., <b>Yim, M.</b>, Kim, G., &amp; Hur, J. W. (2026). <i>BMC Psychology, 14</i>, 560.</p>
-    </div>
-    <div class="card">
-      <h3><a href="https://doi.org/10.1007/s12144-025-08965-8">Validation of the fear of happiness scale and its associations with depression and anxiety in South Korea</a></h3>
-      <p class="meta">Bae, H., Kim, G., <b>Yim, M.</b>, &amp; Hur, J. W. (2026). <i>Current Psychology, 45</i>(4), 351.</p>
-    </div>
-    <div class="card">
-      <h3><a href="https://doi.org/10.1177/00207640251393374">Effects of subjective socioeconomic status and interpersonal and non-interpersonal trauma on extreme social withdrawal: A path analysis</a></h3>
-      <p class="meta">Bae, H., <b>Yim, M.</b>, Lee, J. O., Kim, H., &amp; Hur, J. W. (2025). <i>International Journal of Social Psychiatry, 72</i>(4), 969–980.</p>
-    </div>
-    <div class="card">
-      <h3><a href="https://doi.org/10.1001/jamanetworkopen.2024.61409">Acute alcohol use and suicide</a></h3>
-      <p class="meta"><b>Yim, M.</b>, Kim, H., Kim, G., &amp; Hur, J. W. (2025). <i>JAMA Network Open, 8</i>(2), e2461409. Editor's Choice</p>
-    </div>
-    <div class="card">
-      <h3><a href="https://doi.org/10.1186/s40359-024-02261-z">Factor structures and psychometric properties of three brief versions of the Difficulties in Emotion Regulation Scale in the Korean population</a></h3>
-      <p class="meta">Kim, G.†, <b>Yim, M.†</b>, Bae, H., &amp; Hur, J. W. (2024). <i>BMC Psychology, 12</i>(1), 759.</p>
-    </div>
-    <div class="card">
-      <h3><a href="https://doi.org/10.1080/19361653.2024.2345888">Nonsuicidal self-injury in sexual minorities in Korea: The mediating role of intrapersonal functions and depression</a></h3>
-      <p class="meta"><b>Yim, M.</b>, Kim, G., Jo, E., &amp; Hur, J. W. (2024). <i>International Journal of LGBTQ+ Youth Studies, 22</i>(3), 448–465.</p>
-    </div>
-    <div class="card">
-      <h3><a href="https://doi.org/10.1016/j.chb.2022.107262">Beneath the surface: Clinical and psychosocial correlates of posting nonsuicidal self-injury content online among female young adults</a></h3>
-      <p class="meta">Lee, S. E., <b>Yim, M.</b>, &amp; Hur, J. W. (2022). <i>Computers in Human Behavior, 132</i>, 107262.</p>
-    </div>
-    <div class="card">
-      <h3>Facial emotion recognition and social anxiety in gays and lesbians [in Korean]</h3>
-      <p class="meta">Yang, J. W., <b>Yim, M.</b>, &amp; Yang, E. J. (2016). <i>Cognitive Behavior Therapy in Korea, 16</i>(2), 103–121.</p>
-    </div>
-    <div class="card">
-      <h3>Evidence-based practice in psychotherapy [in Korean]</h3>
-      <p class="meta"><b>Yim, M.</b>, Lee, J., Lee, H., Kim, T., &amp; Choi, K. (2013). <i>Korean Journal of Psychology: General, 32</i>(1), 251–270.</p>
+      <div class="card">
+        <h3><a href="https://doi.org/10.2196/76028" target="_blank" rel="noopener">Efficacy of a cognitive behavioral therapy–based online self-help group for depression and suicide ideation: Randomized controlled trial</a></h3>
+        <p class="meta"><b>Yim, M.†</b>, Kim, H.†, Lee, S. E., Jo, E., &amp; Hur, J. W. (2026). <i>JMIR mHealth and uHealth, 14</i>(1), e76028.</p>
+      </div>
+      <div class="card">
+        <h3><a href="https://doi.org/10.1080/07481756.2026.2636808" target="_blank" rel="noopener">The psychometric properties of the Korean version of the Reasons for Living Inventory for Young Adults–II</a></h3>
+        <p class="meta"><b>Yim, M.</b>, Kim, G., Bae, H., &amp; Hur, J. W. (2026). <i>Measurement and Evaluation in Counseling and Development, 59</i>(4), 461–478.</p>
+      </div>
+      <div class="card">
+        <h3><a href="https://doi.org/10.1186/s40359-026-04075-7" target="_blank" rel="noopener">From childhood maltreatment to depression and anxiety: A network approach focusing on perceived emotional invalidation</a></h3>
+        <p class="meta">Bae, H., <b>Yim, M.</b>, Kim, G., &amp; Hur, J. W. (2026). <i>BMC Psychology, 14</i>, 560.</p>
+      </div>
+      <div class="card">
+        <h3><a href="https://doi.org/10.1007/s12144-025-08965-8" target="_blank" rel="noopener">Validation of the fear of happiness scale and its associations with depression and anxiety in South Korea</a></h3>
+        <p class="meta">Bae, H., Kim, G., <b>Yim, M.</b>, &amp; Hur, J. W. (2026). <i>Current Psychology, 45</i>(4), 351.</p>
+      </div>
+      <div class="card">
+        <h3><a href="https://doi.org/10.1177/00207640251393374" target="_blank" rel="noopener">Effects of subjective socioeconomic status and interpersonal and non-interpersonal trauma on extreme social withdrawal: A path analysis</a></h3>
+        <p class="meta">Bae, H., <b>Yim, M.</b>, Lee, J. O., Kim, H., &amp; Hur, J. W. (2025). <i>International Journal of Social Psychiatry, 72</i>(4), 969–980.</p>
+      </div>
+      <div class="card">
+        <h3><a href="https://doi.org/10.1001/jamanetworkopen.2024.61409" target="_blank" rel="noopener">Acute alcohol use and suicide</a></h3>
+        <p class="meta"><b>Yim, M.</b>, Kim, H., Kim, G., &amp; Hur, J. W. (2025). <i>JAMA Network Open, 8</i>(2), e2461409. Editor's Choice</p>
+      </div>
+      <div class="card">
+        <h3><a href="https://doi.org/10.1186/s40359-024-02261-z" target="_blank" rel="noopener">Factor structures and psychometric properties of three brief versions of the Difficulties in Emotion Regulation Scale in the Korean population</a></h3>
+        <p class="meta">Kim, G.†, <b>Yim, M.†</b>, Bae, H., &amp; Hur, J. W. (2024). <i>BMC Psychology, 12</i>(1), 759.</p>
+      </div>
+      <div class="card">
+        <h3><a href="https://doi.org/10.1080/19361653.2024.2345888" target="_blank" rel="noopener">Nonsuicidal self-injury in sexual minorities in Korea: The mediating role of intrapersonal functions and depression</a></h3>
+        <p class="meta"><b>Yim, M.</b>, Kim, G., Jo, E., &amp; Hur, J. W. (2024). <i>International Journal of LGBTQ+ Youth Studies, 22</i>(3), 448–465.</p>
+      </div>
+      <div class="card">
+        <h3><a href="https://doi.org/10.1016/j.chb.2022.107262" target="_blank" rel="noopener">Beneath the surface: Clinical and psychosocial correlates of posting nonsuicidal self-injury content online among female young adults</a></h3>
+        <p class="meta">Lee, S. E., <b>Yim, M.</b>, &amp; Hur, J. W. (2022). <i>Computers in Human Behavior, 132</i>, 107262.</p>
+      </div>
+      <div class="card">
+        <h3>Facial emotion recognition and social anxiety in gays and lesbians [in Korean]</h3>
+        <p class="meta">Yang, J. W., <b>Yim, M.</b>, &amp; Yang, E. J. (2016). <i>Cognitive Behavior Therapy in Korea, 16</i>(2), 103–121.</p>
+      </div>
+      <div class="card">
+        <h3>Evidence-based practice in psychotherapy [in Korean]</h3>
+        <p class="meta"><b>Yim, M.</b>, Lee, J., Lee, H., Kim, T., &amp; Choi, K. (2013). <i>Korean Journal of Psychology: General, 32</i>(1), 251–270.</p>
+      </div>
     </div>
   </section>
 
   <section id="books">
     <h2>Books</h2>
     <div class="box">
-    <div class="card">
-      <h3><a href="https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=287675336" target="_blank">자해를 하는 마음</a></h3>
-      <p class="meta">임민경 (2022). 아몬드.</p>
-    </div>
-    <div class="card">
-      <h3><a href="https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=235436485" target="_blank">우리는 자살을 모른다</h3>
-      <p class="meta">임민경 (2020).</p>
-    </div>
+      <div class="card">
+        <h3><a href="https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=287675336" target="_blank" rel="noopener">자해를 하는 마음</a></h3>
+        <p class="meta">임민경 (2022). 아몬드.</p>
+      </div>
+      <div class="card">
+        <h3><a href="https://www.aladin.co.kr/shop/wproduct.aspx?ItemId=235436485" target="_blank" rel="noopener">우리는 자살을 모른다</a></h3>
+        <p class="meta">임민경 (2020).</p>
+      </div>
     </div>
   </section>
 
   <section id="education">
-    <h2>Education</h2>
-    <p>Ph.D., Korea University, 2025<br>M.A., Korea University<br>B.A., Korea University</p>
+    <h2>Education &amp; Licenses</h2>
+    <div class="box">
+      <ul>
+        <li>Ph.D. in Clinical and Counseling Psychology, Korea University, 2025</li>
+        <li>M.A. in Clinical and Counseling Psychology, Korea University, 2014</li>
+        <li>B.A. in German Literature and Psychology, Korea University, 2012 (summa cum laude)</li>
+        <li>임상심리전문가, 한국임상심리학회 (2019)</li>
+        <li>정신건강임상심리사 1급, 보건복지부 (2018)</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="clinical">
+    <h2>Clinical Experience</h2>
+    <div class="box">
+      <ul>
+        <li>Clinical Psychologist, Incheon Smile Center (2018–2020)<br>
+          <span class="meta">Trauma-focused psychotherapy and psychological assessment for victims of violent crime</span></li>
+        <li>Clinical Psychology Resident, Department of Psychiatry, Kyung Hee University Hospital (2015–2018)<br>
+          <span class="meta">Psychological assessment, individual and group psychotherapy</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="teaching">
+    <h2>Teaching</h2>
+    <div class="box">
+      <ul>
+        <li>Psychological Assessment (graduate), Korea University, 2026</li>
+        <li>Personality Psychology (undergraduate), Sungshin Women's University, 2026</li>
+        <li>Projective Assessment (graduate), Sungshin Women's University, 2025</li>
+        <li>Advanced Clinical Psychology (graduate), Korea Nazarene University, 2025</li>
+        <li>Introduction to Psychology (undergraduate), Korea National University of Arts, 2025</li>
+        <li>Advanced Abnormal Psychology (graduate), Sogang University, 2024</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="talks">
+    <h2>Workshops &amp; Invited Lectures</h2>
+    <div class="box">
+      <ul>
+        <li>"Todak Todak" Self-Help Group, National Center for Mental Health (2026)</li>
+        <li>From Exploratory to Confirmatory Factor Analysis, Duksung Women's University (2025)</li>
+        <li>Self-Help Groups: Concepts, Operation, and Use, Seoul 50+ Boram Jobs Program (2023)</li>
+        <li>Understanding Nonsuicidal Self-Injury, Guri-Namyangju Office of Education (2022)</li>
+        <li>Self-Help Program for Individuals at High Risk for Mental Illness, National Center for Mental Health (2022)</li>
+        <li>"Todak Todak" Online Self-Help Group, Seoul 50+ Boram Jobs Program (2022)</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="awards">
+    <h2>Honors &amp; Fellowships</h2>
+    <div class="box">
+      <ul>
+        <li>Fulbright Postdoctoral Program (2026–2027)</li>
+        <li>Graduate School Dean's Award for Outstanding Paper, Korea University (2025)</li>
+        <li>Gold Award, BK21 Research Idea Competition, Korea University (2022, 2024)</li>
+        <li>Selected Research Project, Korea University Diversity Competition (2022)</li>
+        <li>Hyundai Motor Chung Mong-Koo Foundation Scholar (2021–2024)</li>
+      </ul>
+    </div>
   </section>
 
   <footer>© Minkyung Yim</footer>
