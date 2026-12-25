@@ -1,0 +1,46 @@
+:root { --bg:#E5E3E4; --card:#f5f4f4; --text:#1E1702; --muted:#342005; --line:#8C886B; --accent:#047C58; }
+body { margin:0; background:var(--bg); color:var(--text); line-height:1.7; font-family:"Nanum Myeongjo",serif; word-break:keep-all; }
+a { color:inherit; }
+a:hover { color:var(--accent); }
+
+.bar { background:var(--accent); }
+.bar nav { max-width:760px; margin:0 auto; padding:10px 24px; display:flex; flex-wrap:wrap; align-items:center; gap:6px 22px; }
+.bar a { color:var(--card); text-decoration:none; font-size:14px; }
+.bar a.name { margin-right:auto; font-size:17px; font-weight:700; }
+.bar a:hover, .bar a.on { color:var(--card); text-decoration:underline; text-underline-offset:6px; }
+
+main { max-width:760px; margin:0 auto; padding:40px 24px 60px; }
+section { margin-top:40px; }
+section:first-child { margin-top:0; }
+h2 { font-size:21px; margin:0 0 20px; padding-bottom:8px; border-bottom:2px solid var(--accent); }
+h3 { font-size:16px; line-height:1.5; margin:0; }
+ul { padding-left:20px; }
+li { margin-bottom:6px; }
+.meta { font-size:14px; color:var(--muted); }
+section a:visited { color:var(--line); }
+section a:hover { color:var(--accent); }
+
+.box { background:rgba(255,255,255,0.5); padding:20px 24px; margin-top:-20px; }
+.box > :first-child { margin-top:0; }
+.box > :last-child { margin-bottom:0; }
+.card { padding:16px 0; border-bottom:1px solid rgba(140,136,107,0.35); }
+.card:first-child { padding-top:0; }
+.card:last-child { padding-bottom:0; border-bottom:0; }
+.card p { margin:8px 0 0; }
+
+.profile { display:flex; gap:28px; align-items:center; justify-content:space-between; flex-wrap:wrap; margin-bottom:36px; }
+.profile img { order:2; width:130px; height:160px; object-fit:cover; }
+.profile h1 { margin:0; font-size:32px; color:var(--accent); }
+.profile h1 span { font-size:21px; font-weight:400; }
+.profile p { margin:6px 0; }
+.role { color:var(--accent); font-weight:700; }
+.aff { font-size:15px; color:var(--muted); }
+.links { display:flex; gap:8px; flex-wrap:wrap; padding-top:10px; }
+.links a { font-size:14px; text-decoration:none; color:var(--accent); border:1px solid var(--accent); padding:3px 12px; }
+.links a:hover { background:var(--accent); color:var(--card); }
+
+.timeline { display:grid; grid-template-columns:repeat(3,1fr); gap:22px; text-align:center; font-size:14px; }
+.timeline b { display:block; color:var(--accent); }
+@media (max-width:560px) { .timeline { grid-template-columns:1fr 1fr; } }
+
+footer { margin-top:48px; font-size:13px; color:var(--muted); }
